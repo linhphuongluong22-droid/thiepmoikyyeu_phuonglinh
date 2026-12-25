@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thiệp mời kỷ yếu</title>
+</head>
+<body style="font-family:sans-serif; text-align:center; padding:80px 20px">
+  <p>Thân mời</p>
+  <h1 id="ten">bạn</h1>
+  <p><a href="https://taothiep.kyyeutnt.vn/t/be8juh28yg">Mở thiệp</a></p>
+  <script>
+    var khach = new URLSearchParams(location.search).get("khach");
+    if (khach) document.getElementById("ten").textContent = khach;
+  </script>
+</body>
+</html>
